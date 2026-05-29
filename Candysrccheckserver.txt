@@ -1,0 +1,44 @@
+1). C:\andy\src\checkserver\ 프로젝트를 만들고 싶어.
+2). 이 프로그램은 단독프로그램(웹이 아닌, QT?)으로 만들어 줘.
+3). /home/kali/Desktop/CombatSkill/ 디렉토리의
+    aix7.2_src/Result/A-Team
+    aix7.2_src/Result/B-Team
+     .....
+
+    redhat7.2_src/Result/A-Team
+    redhat7.2_src/Result/B-Team
+     .....
+
+    network_src/Result/A-Team
+    network_src/Result/B-Team
+     .....
+
+   각각 디렉토리에 번호파일이 있고(1 2 3 4 5 6 7 8 9 10 ....)
+   각각 번호파일의 내용은 1/0이다. (0은 안전, 1은 취약)
+  
+4). 위의 디렉토리를 읽어 
+    각각 페이지에 aix7.2의 각 팀의에 대해 각각의 문제별로 박스를 만들고 
+    0은 안전(연두색으로 박스표현), 1은 취약(빨간색 계통으로 박스표현)
+
+5). 참고로 프로그램은 
+    kali에서 kali로 접속해서 위의 디렉토리를 확인하고 정보를 가져 오는 형식으며
+    IP / ID / Password가 변수로 있다. 
+
+위의 프로그램을 만들어줘.
+
+위의 부분을 CODEX나 기타 ai 자동화 소스 완성도구가 잘 알아 듣도록 
+md 파일로 만들어줘.
+
+----------------------
+1. window에서 테스트 했다.(dist의 실행파일로) ssh는 접속한다. 
+2. 이제 접속후 Result/A/, Result/B 처럼 Result다음에 각각 팀별로 숫자파일이
+   있다. 이 파일을 결과를 읽어와 
+   A-Team의 문자별로 0/1을 박스로 표현
+   B-Team도 마찬가지로 구현해줘.
+
+
+
+
+
+
+
